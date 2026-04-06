@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22203171044",
+    "project_id": "chitprime-ab2c8",
+    "storage_bucket": "chitprime-ab2c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22203171044:android:570680a63893083ac8acf1",
+        "android_client_info": {
+          "package_name": "com.example.chitprime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5HoXSlqiaXFkmOQLszWw3mhFeYKCg31k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
